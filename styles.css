@@ -138,11 +138,24 @@ h1, h2, h3 { line-height: 1.03; }
 .hero h1 span { color: var(--accent); }
 
 .hero-role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .7rem;
   margin-top: 1.5rem;
   font-size: var(--type-subheading);
   font-weight: 680;
   line-height: 1.2;
 }
+
+.hero-age {
+  color: var(--muted);
+  font-size: var(--type-small);
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.hero-age [aria-hidden] { margin-inline-end: .35rem; }
 
 .lead {
   max-width: 41ch;
