@@ -11,7 +11,7 @@
   <link rel="canonical" href="https://slavian57.github.io/">
   <link rel="icon" href="./assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="preload" href="./assets/golos-text.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=profile-age">
+  <link rel="stylesheet" href="./styles.css?v=key-projects">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -43,7 +43,7 @@
     </a>
     <nav aria-label="Разделы портфолио">
       <a href="#cto">Опыт CTO</a>
-      <a href="#case">Кейс</a>
+      <a href="#projects">Проекты</a>
       <a href="https://slavian57.github.io/business-games/">Бизнес игры</a>
       <a href="#contact">Контакты</a>
     </nav>
@@ -204,17 +204,111 @@
       </div>
     </section>
 
-    <section class="section case-study" id="case" aria-labelledby="case-title">
-      <div class="section-intro">
-        <h2 id="case-title">Масштабирование IoT-продуктов</h2>
-        <p>Спроектировал и масштабировал микросервисную IoT-платформу. Руководил разработкой продуктов, которые помогают оцифровывать производство, следить за безопасностью персонала и отслеживать грузы по цепочке поставок. Отдельно отвечал за продукты для шеринга.</p>
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Ключевые проекты</h2>
+      <article id="case">
+        <a class="project-card project-featured" href="./projects/iot-products/" aria-labelledby="case-title" aria-describedby="case-summary case-proof case-tags">
+          <div class="project-media"><img src="./assets/projects/iot-products-telemetry.webp" width="1440" height="960" loading="lazy" decoding="async" alt=""></div>
+          <div class="project-copy">
+            <h3 id="case-title">IoT-платформа</h3>
+            <p id="case-summary">Облачная и локальная версии платформы для промышленности и логистики.</p>
+            <p class="project-proof" id="case-proof"><strong>До 100 000</strong> пакетов телеметрии в минуту</p>
+            <ul class="project-tags" id="case-tags" role="list" lang="en">
+              <li>Transport</li>
+              <li>Logistics</li>
+              <li>Manufacturing</li>
+              <li>Retail</li>
+              <li>Agriculture</li>
+            </ul>
+            <span class="project-more" aria-hidden="true">Подробнее</span>
+          </div>
+        </a>
+      </article>
+      <div class="project-list">
+        <article class="project-card" aria-labelledby="carsharing-title">
+          <div class="project-media"><img src="./assets/projects/carsharing.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+          <div class="project-copy">
+            <h3 id="carsharing-title">Каршеринг</h3>
+            <p id="carsharing-summary">Сервис краткосрочной аренды автомобилей.</p>
+            <ul class="project-tags" id="carsharing-tags" role="list" lang="en">
+              <li>Transport</li>
+              <li>Sharing economy</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card" aria-labelledby="digital-twin-title">
+          <div class="project-media"><img class="project-image-left" src="./assets/projects/digital-twin-metrics.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+          <div class="project-copy">
+            <h3 id="digital-twin-title">Цифровой сотрудник производства</h3>
+            <p id="digital-twin-summary">Цифровой двойник (digital twin) для производства.</p>
+            <ul class="project-tags" id="digital-twin-tags" role="list" lang="en">
+              <li>Manufacturing</li>
+              <li>Safety</li>
+              <li>Occupational safety</li>
+            </ul>
+          </div>
+        </article>
       </div>
-      <dl class="metrics">
-        <div><dt>Одновременно подключённых устройств</dt><dd>до 15 000</dd></div>
-        <div><dt>Пакетов телеметрии в минуту</dt><dd>до 100 000</dd></div>
-        <div><dt>Корпоративных клиентов с white label-решениями</dt><dd>27</dd></div>
-      </dl>
-      <p class="case-footnote">У продуктов более 500 000 пользователей, из них более 20 000 регулярно активны.</p>
+      <details class="projects-extra">
+        <summary>Ещё 5 проектов</summary>
+        <div class="project-list">
+          <article class="project-card" aria-labelledby="scooter-sharing-title">
+            <div class="project-media"><img src="./assets/projects/scooter-sharing.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+            <div class="project-copy">
+              <h3 id="scooter-sharing-title">Самокатошеринг</h3>
+              <p id="scooter-sharing-summary">Сервис краткосрочной аренды самокатов.</p>
+              <ul class="project-tags" id="scooter-sharing-tags" role="list" lang="en">
+                <li>Transport</li>
+                <li>Urban mobility</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card" aria-labelledby="keyless-meeting-rooms-title">
+            <div class="project-media"><img src="./assets/projects/keyless-meeting-rooms-open-door.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+            <div class="project-copy">
+              <h3 id="keyless-meeting-rooms-title">Бесключевая аренда переговорных комнат</h3>
+              <p id="keyless-meeting-rooms-summary">Бронирование переговорных и доступ без физического ключа.</p>
+              <ul class="project-tags" id="keyless-meeting-rooms-tags" role="list" lang="en">
+                <li>Real estate</li>
+                <li>Collaborative consumption</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card" aria-labelledby="last-mile-title">
+            <div class="project-media"><img src="./assets/projects/last-mile-courier.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+            <div class="project-copy">
+              <h3 id="last-mile-title">Сервис доставки последней мили</h3>
+              <p id="last-mile-summary">Доставка заказа получателю на финальном участке маршрута.</p>
+              <ul class="project-tags" id="last-mile-tags" role="list" lang="en">
+                <li>Logistics</li>
+                <li>Retail</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card" aria-labelledby="indoor-positioning-title">
+            <div class="project-media"><img src="./assets/projects/indoor-positioning-warehouse.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+            <div class="project-copy">
+              <h3 id="indoor-positioning-title">Индор позиционирование</h3>
+              <p id="indoor-positioning-summary">Определение местоположения внутри помещений.</p>
+              <ul class="project-tags" id="indoor-positioning-tags" role="list" lang="en">
+                <li>Manufacturing</li>
+                <li>Safety</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card" aria-labelledby="pipeline-monitoring-title">
+            <div class="project-media"><img src="./assets/projects/pipeline-monitoring.webp" width="1152" height="768" loading="lazy" decoding="async" alt=""></div>
+            <div class="project-copy">
+              <h3 id="pipeline-monitoring-title">Мониторинг трубопроводов</h3>
+              <p id="pipeline-monitoring-summary">Отслеживание состояния трубопроводов.</p>
+              <ul class="project-tags" id="pipeline-monitoring-tags" role="list" lang="en">
+                <li>Manufacturing</li>
+                <li>Safety</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </details>
     </section>
 
     <section class="section career" id="career" aria-labelledby="career-title">
