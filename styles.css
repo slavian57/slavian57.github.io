@@ -91,6 +91,52 @@ h1, h2, h3 { line-height: 1.03; }
 
 .brand-mark { flex: none; }
 
+.brand-motion {
+  position: relative;
+  display: grid;
+  width: 22px;
+  height: 22px;
+}
+
+.brand-motion::before, .brand-motion::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.brand-motion::before { width: 12.5%; height: 12.5%; }
+.brand-motion::after { width: 33.333%; height: 5.417%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .brand-motion { --brand-motion-duration: 1.83s; }
+  .brand-motion::before { animation: brand-dot var(--brand-motion-duration) var(--ease-out) both; }
+  .brand-motion::after { animation: brand-dash var(--brand-motion-duration) var(--ease-out) both; }
+  .brand-motion img { animation: brand-assemble var(--brand-motion-duration) var(--ease-out) both; }
+}
+
+@keyframes brand-dot {
+  0%, 13% { opacity: 1; transform: scale(.74); }
+  23% { opacity: 1; transform: scale(1); }
+  37%, 100% { opacity: 0; transform: scale(.35); }
+}
+
+@keyframes brand-dash {
+  0%, 16% { opacity: 0; transform: scaleX(.18); }
+  29%, 40% { opacity: 1; transform: scaleX(1); }
+  64%, 100% { opacity: 0; transform: scaleX(1.35); }
+}
+
+@keyframes brand-assemble {
+  0%, 36% { opacity: 0; transform: scale(.62); }
+  65% { opacity: 1; transform: scale(1.025); }
+  85%, 100% { opacity: 1; transform: none; }
+}
+
 .site-header nav { display: flex; flex-wrap: wrap; gap: 0 clamp(.6rem, 3.2vw, 2.5rem); }
 
 .site-header nav a {
