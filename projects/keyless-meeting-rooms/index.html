@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#232323">
+  <meta name="description" content="Сценарий бесключевой аренды переговорных. Как бронирование комнаты связано с временным доступом и управлением помещениями.">
+  <title>Бесключевая аренда переговорных комнат — Вячеслав Ефимов</title>
+  <link rel="canonical" href="https://slavian57.github.io/projects/keyless-meeting-rooms/">
+  <link rel="icon" href="../../assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=project-case-spacing">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header project-page-header shell">
+    <a class="brand" href="../../" aria-label="На главную портфолио">
+      <img class="brand-mark" src="../../assets/favicon.svg?v=7" width="22" height="22" alt="">
+      <span>Портфолио</span>
+    </a>
+    <nav aria-label="Разделы портфолио"><a href="../../#projects">Все проекты</a></nav>
+  </header>
+  <main class="project-page shell" id="main">
+    <article class="project-case" aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-page-intro">
+          <h1 id="project-title">Бесключевая аренда переговорных комнат</h1>
+          <p class="lead">Бронирование переговорной связано с временным доступом. Арендатор выбирает комнату и время, а дверь можно открыть в пределах подтверждённого интервала.</p>
+        </div>
+        <div class="project-media project-detail-media">
+          <img src="../../assets/projects/keyless-meeting-rooms-open-door.webp" width="1152" height="768" alt="">
+        </div>
+      </header>
+      <div class="project-outline">
+        <section aria-labelledby="project-team">
+          <h2 id="project-team">Команда разработки</h2>
+          <p>Около 10&nbsp;человек</p>
+        </section>
+        <section aria-labelledby="project-architecture">
+          <h2 id="project-architecture">Архитектура</h2>
+          <p>Клиент-серверная</p>
+        </section>
+        <section aria-labelledby="project-complexity">
+          <h2 id="project-complexity">Сложность проекта</h2>
+          <details class="project-difficulty">
+            <summary aria-label="Сложность проекта — 3 из 5" aria-describedby="project-difficulty-note">
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+            </summary>
+            <p class="project-difficulty-note" id="project-difficulty-note">
+              <strong aria-hidden="true">3 из 5</strong>
+              Бронь открывает доступ к нужной двери на время встречи. При переносе или отмене система должна изменить или отозвать доступ.
+            </p>
+          </details>
+        </section>
+        <section aria-labelledby="project-type">
+          <h2 id="project-type">Тип</h2>
+          <p>B2B2C</p>
+        </section>
+        <section class="project-challenges" aria-labelledby="project-challenges">
+          <h2 id="project-challenges">Основные вызовы</h2>
+          <p>Проверить гипотезы о спросе и подобрать удобный процесс аренды от бронирования до завершения.</p>
+        </section>
+      </div>
+      <div class="project-story">
+        <section aria-labelledby="case-task">
+          <h2 id="case-task">Задача</h2>
+          <p>В коворкинге одну переговорную за день используют несколько команд. Администратор ведёт расписание и следит, чтобы участники каждой встречи могли попасть в нужную комнату. Если бронь даёт доступ на время встречи, посетителю уже не нужно забирать ключ на стойке.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru/industries/property-rental">Сценарии аренды помещений Rightech</a></p>
+        </section>
+        <section aria-labelledby="case-booking">
+          <h2 id="case-booking">Сценарий аренды</h2>
+          <p>Посетитель видит свободные интервалы, выбирает подходящий и получает подтверждение. К началу встречи ему выдаётся доступ к нужной двери. После окончания брони временное разрешение истекает, и помещение можно передать следующему арендатору.</p>
+          <p>Если встречу перенесли, меняется время доступа. Если её отменили, интервал снова становится свободным, а выданное разрешение отзывается.</p>
+          <p class="project-reference"><a href="https://help.kisi.io/bookings/bookings-docs/">Пример временного доступа по брони в документации Kisi</a></p>
+        </section>
+        <section aria-labelledby="case-admin">
+          <h2 id="case-admin">Что полезно администратору</h2>
+          <p>По расписанию можно увидеть занятость комнат, а по событиям доступа — разобраться с обращением гостя. Например, если человек не может войти, администратору важно быстро проверить время встречи, номер комнаты и действует ли выданное разрешение.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

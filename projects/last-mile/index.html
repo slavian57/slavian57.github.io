@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#232323">
+  <meta name="description" content="Сценарий доставки последней мили. Назначение курьера, контроль маршрута, подтверждение вручения и повторная доставка.">
+  <title>Сервис доставки последней мили — Вячеслав Ефимов</title>
+  <link rel="canonical" href="https://slavian57.github.io/projects/last-mile/">
+  <link rel="icon" href="../../assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=project-case-spacing">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header project-page-header shell">
+    <a class="brand" href="../../" aria-label="На главную портфолио">
+      <img class="brand-mark" src="../../assets/favicon.svg?v=7" width="22" height="22" alt="">
+      <span>Портфолио</span>
+    </a>
+    <nav aria-label="Разделы портфолио"><a href="../../#projects">Все проекты</a></nav>
+  </header>
+  <main class="project-page shell" id="main">
+    <article class="project-case" aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-page-intro">
+          <h1 id="project-title">Сервис доставки последней мили</h1>
+          <p class="lead">Последняя миля начинается, когда заказ передают на доставку получателю. Сервис связывает заказ, работу курьера и подтверждение вручения.</p>
+        </div>
+        <div class="project-media project-detail-media">
+          <img src="../../assets/projects/last-mile-courier.webp" width="1152" height="768" alt="">
+        </div>
+      </header>
+      <div class="project-outline">
+        <section aria-labelledby="project-team">
+          <h2 id="project-team">Команда разработки</h2>
+          <p>Около 10&nbsp;человек</p>
+        </section>
+        <section aria-labelledby="project-architecture">
+          <h2 id="project-architecture">Архитектура</h2>
+          <p>Микросервисная</p>
+        </section>
+        <section aria-labelledby="project-complexity">
+          <h2 id="project-complexity">Сложность проекта</h2>
+          <details class="project-difficulty">
+            <summary aria-label="Сложность проекта — 4 из 5" aria-describedby="project-difficulty-note">
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+            </summary>
+            <p class="project-difficulty-note" id="project-difficulty-note">
+              <strong aria-hidden="true">4 из 5</strong>
+              Нужно согласовать статусы заказов, маршруты курьеров и подтверждение вручения. Перенос или возврат должен отражаться в истории заказа.
+            </p>
+          </details>
+        </section>
+        <section aria-labelledby="project-type">
+          <h2 id="project-type">Тип</h2>
+          <p>B2B2C</p>
+        </section>
+        <section class="project-challenges" aria-labelledby="project-challenges">
+          <h2 id="project-challenges">Основные вызовы</h2>
+          <p>Поддерживать множество интеграций с внешними системами и учитывать различия в их API-контрактах.</p>
+        </section>
+      </div>
+      <div class="project-story">
+        <section aria-labelledby="case-task">
+          <h2 id="case-task">Задача</h2>
+          <p>У курьера за смену несколько адресов и разные интервалы доставки. Диспетчеру нужно видеть, на каком этапе каждый заказ, а получателю — понимать, когда ждать курьера.</p>
+        </section>
+        <section aria-labelledby="case-delivery">
+          <h2 id="case-delivery">Путь заказа до получателя</h2>
+          <p>В рабочем сценарии курьер получает задание с адресом и интервалом вручения, забирает отправление и отмечает завершение доставки. Получатель видит статус своего заказа, а диспетчер следит за ходом маршрута и отклонениями от графика.</p>
+          <p>Отметка о прибытии говорит, что курьер на месте. Подтверждение вручения закрывает заказ. Эти события полезно видеть отдельно, чтобы статус в приложении совпадал с тем, что произошло на адресе.</p>
+          <p class="project-reference"><a href="https://yandex.ru/routing/doc/ru/delivery/functions/order-status">Статусы курьерских заказов в документации Яндекс Маршрутизации</a></p>
+        </section>
+        <section aria-labelledby="case-exceptions">
+          <h2 id="case-exceptions">Если доставку не удалось завершить</h2>
+          <p>Получателя может не оказаться дома, а адрес иногда нужно уточнить. Курьер фиксирует причину в карточке заказа. Диспетчер решает, назначить повторную попытку или вернуть отправление. Запись об этом остаётся в истории заказа.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru/use-cases/couriers">Возможности мониторинга курьеров на Rightech IoT Core</a></p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#232323">
+  <meta name="description" content="Кейс мониторинга трубопровода. События привязаны к участкам трубы, а диспетчер получает уведомление для проверки.">
+  <title>Мониторинг трубопроводов — Вячеслав Ефимов</title>
+  <link rel="canonical" href="https://slavian57.github.io/projects/pipeline-monitoring/">
+  <link rel="icon" href="../../assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=project-case-spacing">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header project-page-header shell">
+    <a class="brand" href="../../" aria-label="На главную портфолио">
+      <img class="brand-mark" src="../../assets/favicon.svg?v=7" width="22" height="22" alt="">
+      <span>Портфолио</span>
+    </a>
+    <nav aria-label="Разделы портфолио"><a href="../../#projects">Все проекты</a></nav>
+  </header>
+  <main class="project-page shell" id="main">
+    <article class="project-case" aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-page-intro">
+          <h1 id="project-title">Мониторинг трубопроводов</h1>
+          <p class="lead">Система наблюдения за протяжённым трубопроводом. При подозрительном событии диспетчер получает уведомление и видит участок, который нужно проверить.</p>
+        </div>
+        <div class="project-media project-detail-media">
+          <img src="../../assets/projects/pipeline-monitoring.webp" width="1152" height="768" alt="">
+        </div>
+      </header>
+      <div class="project-outline">
+        <section aria-labelledby="project-team">
+          <h2 id="project-team">Команда разработки</h2>
+          <p>Около 7&nbsp;человек</p>
+        </section>
+        <section aria-labelledby="project-architecture">
+          <h2 id="project-architecture">Архитектура</h2>
+          <p>Микросервисы, LoRa</p>
+        </section>
+        <section aria-labelledby="project-complexity">
+          <h2 id="project-complexity">Сложность проекта</h2>
+          <details class="project-difficulty">
+            <summary aria-label="Сложность проекта — 3 из 5" aria-describedby="project-difficulty-note">
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+            </summary>
+            <p class="project-difficulty-note" id="project-difficulty-note">
+              <strong aria-hidden="true">3 из 5</strong>
+              Сигналы с точек контроля нужно привязать к участкам трубы, чтобы диспетчер мог направить бригаду туда, где произошёл инцидент.
+            </p>
+          </details>
+        </section>
+        <section aria-labelledby="project-type">
+          <h2 id="project-type">Тип</h2>
+          <p>B2B</p>
+        </section>
+        <section class="project-challenges" aria-labelledby="project-challenges">
+          <h2 id="project-challenges">Основные вызовы</h2>
+          <p>Проверить систему в длительной эксплуатации и оценить её экономический эффект.</p>
+        </section>
+      </div>
+      <div class="project-story">
+        <section aria-labelledby="case-task">
+          <h2 id="case-task">Задача</h2>
+          <p>На длинной трассе бригаде важно знать, где искать возможное повреждение. Между обходами диспетчер может получать сигналы с отдельных участков и по истории событий понять, когда появился первый признак отклонения.</p>
+        </section>
+        <section aria-labelledby="case-observation">
+          <h2 id="case-observation">Как диспетчер находит нужный участок</h2>
+          <p>На схеме трубопровода событие привязано к конкретному сегменту. Диспетчер передаёт бригаде этот участок для проверки. Если уведомления повторяются, история помогает выяснить, происходило ли это раньше на том же отрезке.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru/use-cases/pipelines">Функции мониторинга трубопроводов Rightech</a></p>
+        </section>
+        <section aria-labelledby="case-result">
+          <h2 id="case-result">Что показало внедрение</h2>
+          <p>Rightech описывает внедрение с восемью точками контроля. На схему вывели состояние сегментов трубы и настроили автоматические оповещения о событиях. Это даёт диспетчеру информацию для локализации участка до выезда бригады.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru">Публичный кейс контроля трубопровода на сайте Rightech</a></p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

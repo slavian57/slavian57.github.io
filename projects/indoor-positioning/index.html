@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#232323">
+  <meta name="description" content="Кейс о позиционировании внутри помещений. Планы этажей, контроль зон и практический пример на ГЭС.">
+  <title>Индор позиционирование — Вячеслав Ефимов</title>
+  <link rel="canonical" href="https://slavian57.github.io/projects/indoor-positioning/">
+  <link rel="icon" href="../../assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=project-case-spacing">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header project-page-header shell">
+    <a class="brand" href="../../" aria-label="На главную портфолио">
+      <img class="brand-mark" src="../../assets/favicon.svg?v=7" width="22" height="22" alt="">
+      <span>Портфолио</span>
+    </a>
+    <nav aria-label="Разделы портфолио"><a href="../../#projects">Все проекты</a></nav>
+  </header>
+  <main class="project-page shell" id="main">
+    <article class="project-case" aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-page-intro">
+          <h1 id="project-title">Индор позиционирование</h1>
+          <p class="lead">Позиционирование внутри зданий помогает определить, на каком этаже и в какой зоне находится человек или оборудование. Эту информацию можно использовать для навигации на площадке и работы диспетчера.</p>
+        </div>
+        <div class="project-media project-detail-media">
+          <img src="../../assets/projects/indoor-positioning-warehouse.webp" width="1152" height="768" alt="">
+        </div>
+      </header>
+      <div class="project-outline">
+        <section aria-labelledby="project-team">
+          <h2 id="project-team">Команда разработки</h2>
+          <p>Около 7&nbsp;человек</p>
+        </section>
+        <section aria-labelledby="project-architecture">
+          <h2 id="project-architecture">Архитектура</h2>
+          <p>BLE-маяки в mesh-сети, микросервисы</p>
+        </section>
+        <section aria-labelledby="project-complexity">
+          <h2 id="project-complexity">Сложность проекта</h2>
+          <details class="project-difficulty">
+            <summary aria-label="Сложность проекта — 5 из 5" aria-describedby="project-difficulty-note">
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+            </summary>
+            <p class="project-difficulty-note" id="project-difficulty-note">
+              <strong aria-hidden="true">5 из 5</strong>
+              Нужно различать соседние помещения и этажи, проверить покрытие маяками и фиксировать переходы между зонами на реальном объекте.
+            </p>
+          </details>
+        </section>
+        <section aria-labelledby="project-type">
+          <h2 id="project-type">Тип</h2>
+          <p>B2B</p>
+        </section>
+        <section class="project-challenges" aria-labelledby="project-challenges">
+          <h2 id="project-challenges">Основные вызовы</h2>
+          <p>Добиться нужной точности позиционирования с учётом ограничений оборудования.</p>
+        </section>
+      </div>
+      <div class="project-story">
+        <section aria-labelledby="case-task">
+          <h2 id="case-task">Задача</h2>
+          <p>На многоэтажном объекте точка на общей карте может соответствовать двум разным помещениям, расположенным друг над другом. Сотруднику службы эксплуатации нужен этаж и участок, а при инциденте эти сведения помогают направить помощь к правильному входу.</p>
+        </section>
+        <section aria-labelledby="case-zones">
+          <h2 id="case-zones">Положение на плане и события в зонах</h2>
+          <p>План здания разбивают на этажи и рабочие зоны. Положение объекта можно показать на схеме, а вход и выход из зоны сохранить как события. Например, для тележки достаточно знать, в каком помещении она сейчас, а для обхода важно также время посещения контрольных зон.</p>
+          <p>Возможности платформы Rightech включают позиционирование внутри помещений и геозоны с учётом этажности.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru/about-platform">Функции позиционирования Rightech IoT Core</a></p>
+        </section>
+        <section aria-labelledby="case-deployment">
+          <h2 id="case-deployment">Пример на ГЭС</h2>
+          <p>В описанном Rightech внедрении подготовили планы помещений и отметили зоны контроля. По мере развития проекта оснастили маяками помещения и этажи здания, чтобы показывать положение сотрудников на поэтажных схемах. События входа и выхода использовали в правилах для опасных зон.</p>
+          <p class="project-reference"><a href="https://spark.ru/startup/rightech-io/blog/150262/monitoring-personala-realizatsiya-proekta-na-primere-ges">Описание внедрения на ГЭС от Rightech</a></p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

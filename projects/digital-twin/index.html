@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#232323">
+  <meta name="description" content="Кейс «Цифровой сотрудник» о безопасности на производстве. Что видит диспетчер и как носимые устройства помогают реагировать на инциденты.">
+  <title>Цифровой сотрудник производства — Вячеслав Ефимов</title>
+  <link rel="canonical" href="https://slavian57.github.io/projects/digital-twin/">
+  <link rel="icon" href="../../assets/portfolio-favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=project-case-spacing">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header project-page-header shell">
+    <a class="brand" href="../../" aria-label="На главную портфолио">
+      <img class="brand-mark" src="../../assets/favicon.svg?v=7" width="22" height="22" alt="">
+      <span>Портфолио</span>
+    </a>
+    <nav aria-label="Разделы портфолио"><a href="../../#projects">Все проекты</a></nav>
+  </header>
+  <main class="project-page shell" id="main">
+    <article class="project-case" aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-page-intro">
+          <h1 id="project-title">Цифровой сотрудник производства</h1>
+          <p class="lead">Руководил разработкой «Цифрового сотрудника» для охраны труда на производстве. Решение связывает данные с носимых устройств с местоположением человека и событиями на площадке.</p>
+        </div>
+        <div>
+          <div class="project-media project-detail-media">
+            <img src="../../assets/projects/digital-twin-metrics.webp" width="1152" height="768" alt="Сотрудник и его цифровой двойник. Условные показатели на двойнике — пульс 76 ударов в минуту, температура тела 36,6 °C, алкоголь в крови 0,00 ‰, PM2.5 12 мкг/м³ и CO₂ 620 ppm.">
+          </div>
+          <a class="project-more" href="../../assets/projects/digital-twin-metrics.webp">Открыть иллюстрацию в полном размере</a>
+        </div>
+      </header>
+      <div class="project-outline">
+        <section aria-labelledby="project-team">
+          <h2 id="project-team">Команда разработки</h2>
+          <p>Более 10&nbsp;человек</p>
+        </section>
+        <section aria-labelledby="project-architecture">
+          <h2 id="project-architecture">Архитектура</h2>
+          <p>Клиент-серверная, микросервисы, LoRa</p>
+        </section>
+        <section aria-labelledby="project-complexity">
+          <h2 id="project-complexity">Сложность проекта</h2>
+          <details class="project-difficulty">
+            <summary aria-label="Сложность проекта — 4 из 5" aria-describedby="project-difficulty-note">
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip is-filled" aria-hidden="true"></span>
+              <span class="difficulty-chip" aria-hidden="true"></span>
+            </summary>
+            <p class="project-difficulty-note" id="project-difficulty-note">
+              <strong aria-hidden="true">4 из 5</strong>
+              Нужно связать показания носимых устройств, местоположение сотрудника и сигнал тревоги. Диспетчер должен сразу понять, кому нужна помощь и где искать человека.
+            </p>
+          </details>
+        </section>
+        <section aria-labelledby="project-type">
+          <h2 id="project-type">Тип</h2>
+          <p>B2B</p>
+        </section>
+        <section class="project-challenges" aria-labelledby="project-challenges">
+          <h2 id="project-challenges">Основные вызовы</h2>
+          <p>Компенсировать ограничения оборудования средствами ПО.</p>
+        </section>
+      </div>
+      <div class="project-story">
+        <section aria-labelledby="case-task">
+          <h2 id="case-task">Задача</h2>
+          <p>На большой площадке диспетчеру нужно быстро понять, кому требуется помощь и куда её направить. Если человек подал сигнал тревоги или устройство зафиксировало падение, в карточке события полезно сразу видеть сотрудника, время и последнее известное местоположение.</p>
+          <p>Цифровой двойник здесь — рабочее представление сотрудника. В нём данные о человеке связаны с производственными зонами и событиями смены. Числа на обложке условные.</p>
+          <p class="project-reference"><a href="https://otus.ru/instructors/1354">Об авторе и проекте в профиле OTUS</a></p>
+        </section>
+        <section aria-labelledby="case-operator">
+          <h2 id="case-operator">Что видит диспетчер</h2>
+          <p>В описании решения Rightech есть положение сотрудника на карте, тревожная кнопка, фиксация падений и контроль использования средств индивидуальной защиты. События остаются в истории, поэтому после инцидента можно восстановить последовательность действий и уточнить, в какой зоне он начался.</p>
+          <p class="project-reference"><a href="https://rightech.io/ru/use-cases/staff-monitoring">Описание мониторинга персонала</a></p>
+        </section>
+        <section aria-labelledby="case-pilot">
+          <h2 id="case-pilot">Пример внедрения на ГЭС</h2>
+          <p>В опубликованном примере Rightech сначала проверили тревожные кнопки и позиционирование, затем добавили пульсометры и датчики наличия СИЗ. После пилота решение перевели в промышленную эксплуатацию. Для диспетчера данные о положении и сигналы помощи стали частью одного рабочего процесса.</p>
+          <p class="project-reference"><a href="https://spark.ru/startup/rightech-io/blog/150262/monitoring-personala-realizatsiya-proekta-na-primere-ges">Отчёт Rightech о внедрении на ГЭС</a></p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
